@@ -4,8 +4,11 @@
 | Page | Event | since | Descriptions |
 |------|-------|-------|--------------|
 | home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded and datatructure are availabe |
+| review | WFESReviewPageLoaded | 0.2 | review candidate loaded |
+| review | WFESReviewDecisionSent | 0.2 | decision made and sent to Wayfarer server |
 |  |  |  |  |
 |  |  |  |  |
+
 ### usage example
     ...
     function homePageLoaded() {
@@ -19,5 +22,7 @@ Please use developer Console to inspect the variables since I only provide acces
 | Page | Variable | since | Description |
 |------|----------|-------|-------------|
 | home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects |
+| review | window.wfes.review.pageData | 0.2 | candidate data |
+| review | window.wfes.review.decision | 0.2 | candidate data and review decision made |
 |  |  |  |  |
-
+|  |  |  |  |
