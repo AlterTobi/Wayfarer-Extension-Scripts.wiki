@@ -18,7 +18,7 @@
     ...
 
 ## Data Structures
-Please use developer Console to inspect the variables since I only provide access to them.
+Please use developer console to inspect the variables since I only provide access to them.
 | Page | Variable | since | Description |
 |------|----------|-------|-------------|
 | home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects |
