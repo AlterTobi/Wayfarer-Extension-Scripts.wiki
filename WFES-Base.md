@@ -1,4 +1,4 @@
-# Developer Dokumentation - Events and Data Structures
+# Developer Documentation - Events and Data Structures
 
 ## Events
 | Page | Event | since | Descriptions |
