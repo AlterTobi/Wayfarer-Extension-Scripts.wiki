@@ -2,12 +2,13 @@
 
 ## Events
 | Page | Event | since | Description |
-|------|-------|-------|--------------|
+|------|-------|-------|-------------|
 | home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded and datatructure are availabe |
 | review | WFESReviewPageLoaded | 0.2 | review candidate loaded |
 | review | WFESReviewDecisionSent | 0.2 | decision made and sent to Wayfarer server |
 | profile | WFESProfileLoaded | 0.3 | user profile loaded |
-|  |  |  |  |
+| nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
+| nominations | WFESNominationDetailLoaded | 0.4 | selected nomination loaded |
 
 ### usage example
     ...
@@ -25,4 +26,5 @@ Please use developer console to inspect the variables since I only provide acces
 | review | window.wfes.review.pageData | 0.2 | candidate data |
 | review | window.wfes.review.decision | 0.2 | candidate data and review decision made |
 | profile | window.wfes.profile | 0.3 | user profile data |
-|  |  |  |  |
+| nominations | window.wfes.nominations.list | 0.4 | list of nominations |
+| nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
