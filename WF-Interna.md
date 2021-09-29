@@ -9,6 +9,6 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | skip | POST | review übersprungen | 0.2 |
 | manage | GET | Nomination List | |
 | detail | POST | Nomination Details | |
-| profile | GET | Nutzerdaten | |
+| profile | GET | Nutzerdaten | 0.3 |
 
 
