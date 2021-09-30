@@ -3,8 +3,11 @@
 ## Events
 | Page | Event | since | Description |
 |------|-------|-------|-------------|
-| home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded and datatructure are availabe |
-| review | WFESReviewPageLoaded | 0.2 | review candidate loaded |
+| home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded |
+| review | WFESReviewPageLoaded | 0.2 | review candidate page loaded  (all)|
+| review | WFESReviewPageNewLoaded| 0.5 | review loaded - new candidate |
+| review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
+| review | WFESReviewPagePhotoLoaded| 0.5 | review loaded - photo edit|
 | review | WFESReviewDecisionSent | 0.2 | decision made and sent to Wayfarer server |
 | profile | WFESProfileLoaded | 0.3 | user profile loaded |
 | nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
