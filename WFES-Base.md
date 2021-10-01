@@ -29,6 +29,7 @@ Please use developer console to inspect the variables since I only provide acces
 | home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects |
 | review | window.wfes.review.pageData | 0.2 | candidate data |
 | review | window.wfes.review.decision | 0.2 | candidate data and review decision made |
+| review | window.wfes.edit | 0.6 | information about types of edits |
 | profile | window.wfes.profile | 0.3 | user profile data |
 | nominations | window.wfes.nominations.list | 0.4 | list of nominations |
 | nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
