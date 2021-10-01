@@ -9,6 +9,7 @@
 | review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
 | review | WFESReviewPagePhotoLoaded| 0.5 | review loaded - photo edit|
 | review | WFESReviewDecisionSent | 0.2 | decision made and sent to Wayfarer server |
+| skip | WFESReviewDecisionSent | 0.2 | candidate skipped |
 | profile | WFESProfileLoaded | 0.3 | user profile loaded |
 | nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
 | nominations | WFESNominationDetailLoaded | 0.4 | selected nomination loaded |
