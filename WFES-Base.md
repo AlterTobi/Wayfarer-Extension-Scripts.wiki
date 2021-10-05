@@ -34,4 +34,4 @@ Please use developer console to inspect the variables since I only provide acces
 | profile | window.wfes.profile | 0.3 | user profile data |
 | nominations | window.wfes.nominations.list | 0.4 | list of nominations |
 | nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
-| --- | window.wfes.properties | 0.6 | propereties |
+| --- | window.wfes.properties | 0.6 | properties |
