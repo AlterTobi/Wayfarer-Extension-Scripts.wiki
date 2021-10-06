@@ -12,6 +12,6 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | profile | GET | Nutzerdaten | 0.3 |
 | settings | GET/POST | Einstellungenn ||
 | properties | GET | ||
-
+| criteria | GET | Wayspot Kriterien (Hilfe) ||
 
 
