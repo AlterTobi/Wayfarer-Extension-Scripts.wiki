@@ -37,5 +37,4 @@ Da ich diese Scripte nicht alle selbst ausprobiert habe, hier einfach ungeordnet
 
 * https://github.com/AlterTobi/Wayfarer-Extension-Scripts
 * https://github.com/tehstone?tab=repositories
-* https://gitlab.com/fotofreund0815/opr-stats
 * https://gitlab.com/AlfonsoML/wayfarer
