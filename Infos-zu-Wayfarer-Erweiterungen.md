@@ -36,5 +36,5 @@ Es gibt noch weitere Scripte, welche unabhängig von WF+ oder WF Toolkit funktio
 Da ich diese Scripte nicht alle selbst ausprobiert habe, hier einfach ungeordnet die Links zu den Autoren/Scripten
 
 * https://github.com/AlterTobi/Wayfarer-Extension-Scripts
-* https://github.com/tehstone?tab=repositories
+* https://github.com/tehstone/wayfarer-addons
 * https://gitlab.com/AlfonsoML/wayfarer
