@@ -35,6 +35,5 @@ Hier findet man Scripte, die das Wayfarer Toolkit als Basis haben und einzelne F
 Es gibt noch weitere Scripte, welche unabhängig von WF+ oder WF Toolkit funktionieren. Z.B. der Wayfarer Planner/Exporter.
 Da ich diese Scripte nicht alle selbst ausprobiert habe, hier einfach ungeordnet die Links zu den Autoren/Scripten
 
-* https://github.com/AlterTobi/Wayfarer-Extension-Scripts
 * https://github.com/tehstone?tab=repositories
 * https://gitlab.com/AlfonsoML/wayfarer
