@@ -13,5 +13,6 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | settings | GET/POST | Einstellungenn ||
 | properties | GET | ||
 | criteria | GET | Wayspot Kriterien (Hilfe) ||
+| messages?language=XX | GET | text strings in language XX | 0.7 |
 
 
