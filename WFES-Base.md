@@ -35,3 +35,4 @@ Please use developer console to inspect the variables since I only provide acces
 | nominations | window.wfes.nominations.list | 0.4 | list of nominations |
 | nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
 | --- | window.wfes.properties | 0.6 | properties |
+| messages | window.wfes.messages | 0.7 | language strings |
