@@ -8,11 +8,11 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | review | POST | Bewertungsergebnis | 0.2 |
 | skip | POST | review übersprungen | 0.2 |
 | manage | GET | Nomination List | 0.4 |
-| detail | POST | Nomination Details | 0.4 |
+| manage/detail | POST | Nomination Details | 0.4 |
 | profile | GET | Nutzerdaten | 0.3 |
 | settings | GET/POST | Einstellungenn ||
 | properties | GET | ||
 | criteria | GET | Wayspot Kriterien (Hilfe) ||
 | messages?language=XX | GET | text strings in language XX | 0.7 |
-
+| manage/appeal | POST | Appeal Details | 0.9 |
 
