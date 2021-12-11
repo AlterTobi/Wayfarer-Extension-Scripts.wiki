@@ -9,6 +9,7 @@
 | review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
 | review | WFESReviewPagePhotoLoaded| 0.5 | review loaded - photo edit|
 | review | WFESReviewDecisionSent | 0.2 | decision made and sent to Wayfarer server |
+| review | WFESReviewAppealSent| 0.9 | appeal made and sent to Wayfarer server |
 | skip | WFESReviewDecisionSent | 0.2 | candidate skipped |
 | profile | WFESProfileLoaded | 0.3 | user profile loaded |
 | nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
@@ -31,6 +32,7 @@ Please use developer console to inspect the variables since I only provide acces
 | review | window.wfes.review.pageData | 0.2 | candidate data |
 | review | window.wfes.review.decision | 0.2 | candidate data and review decision made |
 | review | window.wfes.edit | 0.6 | information about types of edits |
+| review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) |
 | profile | window.wfes.profile | 0.3 | user profile data |
 | nominations | window.wfes.nominations.list | 0.4 | list of nominations |
 | nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
