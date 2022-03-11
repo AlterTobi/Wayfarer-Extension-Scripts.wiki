@@ -24,6 +24,12 @@
     window.addEventListener("WFESHomePageLoaded",homePageLoaded);
     ...
 
+## getter
+
+## setter
+
+## public functions
+
 ## Data Structures - discontinued
 | Page/URL | Variable | since | Description |
 |------|----------|-------|-------------|
