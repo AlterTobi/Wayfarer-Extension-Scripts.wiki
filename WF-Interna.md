@@ -19,7 +19,7 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 
 # data and fields
 ## manage/detail, since 4.7
-appealNotes: ""
-canAppeal: false
-canHold: false
-canReleaseHold: true
+`appealNotes: ""`
+`canAppeal: false`
+`canHold: false`
+`canReleaseHold: true`
