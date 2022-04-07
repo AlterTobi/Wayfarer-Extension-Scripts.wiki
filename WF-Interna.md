@@ -15,4 +15,5 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | criteria | GET | Wayspot Kriterien (Hilfe) |||
 | messages?language=XX | GET | text strings in language XX || 0.7 |
 | manage/appeal | POST | Appeal Details | 4.4 | 0.9 |
+| manage/hold | POST | ID | 4.7 | |
 
