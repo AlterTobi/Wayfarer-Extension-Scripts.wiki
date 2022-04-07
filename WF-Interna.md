@@ -1,4 +1,4 @@
-XMLHttpRequest
+#XMLHttpRequest
 
 Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | URI | Typ | Beschreibung | WF | WFES? |
@@ -17,3 +17,9 @@ Prefix: <https://wayfarer.nianticlabs.com/api/v1/vault/>
 | manage/appeal | POST | Appeal Details | 4.4 | 0.9 |
 | manage/hold | POST | ID | 4.7 | |
 
+# data and fields
+## manage/detail, since 4.7
+appealNotes: ""
+canAppeal: false
+canHold: false
+canReleaseHold: true
