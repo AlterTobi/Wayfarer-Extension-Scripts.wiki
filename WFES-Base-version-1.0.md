@@ -25,10 +25,31 @@
     ...
 
 ## getter
+all functions are prefixed by **window.wfes.g**
+### nominationsList()
+returns the nominations list
+### nominationDetail()
+returns details of selected nomination
+### canAppeal()
 
 ## setter
 
 ## public functions
+all functions are prefixed by **window.wfes.f**
+
+### addCSS(id, styles)
+Add CSS-Element to document's head section as long it does not yet exist.
+| param | description |
+| --- | --- |
+| id | id for HTML style tag |
+| style | text containing the CSS |
+
+### localSave(name, content)
+Save content as name in localStorage
+### sessionSave(name, content)
+Save content as name in sessionStorage
+### makeIDbasedDictionary(itemlist)
+return id based dict from itemlist
 
 ## Data Structures - discontinued
 | Page/URL | Variable | since | Description |
