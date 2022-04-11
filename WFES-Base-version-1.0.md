@@ -15,6 +15,7 @@
 | nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
 | nominations | WFESNominationDetailLoaded | 0.4 | selected nomination loaded |
 | --- | WFESPropertiesLoaded | 0.6 | properties loaded |
+| --- | WFESVersionChanged | 1.0 | got wf Version from request |
 
 ### usage example
     ...
@@ -31,6 +32,7 @@ returns the nominations list
 ### nominationDetail()
 returns details of selected nomination
 ### canAppeal()
+### wfVersion()
 
 ## setter
 
@@ -51,18 +53,18 @@ Save content as name in sessionStorage
 ### makeIDbasedDictionary(itemlist)
 return id based dict from itemlist
 
-## Data Structures - discontinued
-| Page/URL | Variable | since | Description |
-|------|----------|-------|-------------|
-| home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects |
-| review | window.wfes.review.pageData | 0.2 | candidate data |
-| review | window.wfes.review.decision | 0.2 | candidate data and review decision made |
-| review | window.wfes.edit | 0.6 | information about types of edits |
-| review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) |
-| profile | window.wfes.profile | 0.3 | user profile data |
-| nominations | window.wfes.nominations.list | 0.4 | list of nominations |
-| nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination |
-| --- | window.wfes.properties | 0.6 | properties |
-| messages | window.wfes.messages | 0.7 | language strings |
-| nominations | window.wfes.nominations.canAppeal| 0.8 | appeal available? |
-| nominations | window.wfes.nominations.wayspots | 0.8 | -empty- |
+## Data Structures - discontinued / how to get them now
+| Page/URL | Variable | since | Description | get with |
+|------|----------|-------|-------------|-------|
+| home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects ||
+| review | window.wfes.review.pageData | 0.2 | candidate data ||
+| review | window.wfes.review.decision | 0.2 | candidate data and review decision made ||
+| review | window.wfes.edit | 0.6 | information about types of edits ||
+| review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) ||
+| profile | window.wfes.profile | 0.3 | user profile data ||
+| nominations | window.wfes.nominations.list | 0.4 | list of nominations | nominationsList() |
+| nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination | nominationDetail() |
+| --- | window.wfes.properties | 0.6 | properties ||
+| messages | window.wfes.messages | 0.7 | language strings ||
+| nominations | window.wfes.nominations.canAppeal| 0.8 | appeal available? | canAppeal() |
+| nominations | window.wfes.nominations.wayspots | 0.8 | -empty- ||
