@@ -33,6 +33,7 @@ returns the nominations list
 returns details of selected nomination
 ### canAppeal()
 ### wfVersion()
+### reviewPageData()
 
 ## setter
 
@@ -57,7 +58,7 @@ return id based dict from itemlist
 | Page/URL | Variable | since | Description | get with |
 |------|----------|-------|-------------|-------|
 | home | window.wfes.showcase.list | 0.1 | lists the 3 showcase objects ||
-| review | window.wfes.review.pageData | 0.2 | candidate data ||
+| review | window.wfes.review.pageData | 0.2 | candidate data | reviewPageData() |
 | review | window.wfes.review.decision | 0.2 | candidate data and review decision made ||
 | review | window.wfes.edit | 0.6 | information about types of edits ||
 | review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) ||
