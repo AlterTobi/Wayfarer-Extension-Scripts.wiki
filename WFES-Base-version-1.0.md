@@ -4,6 +4,7 @@
 | Page | Event | since | Description |
 |------|-------|-------|-------------|
 | home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded |
+| hone | WFESShowCaseClick | 1.1 | click arrow to switch between Wayspots on showcase |
 | review | WFESReviewPageLoaded | 0.2 | review candidate page loaded  (all)|
 | review | WFESReviewPageNewLoaded| 0.5 | review loaded - new candidate |
 | review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
@@ -62,11 +63,11 @@ return id based dict from itemlist
 | review | window.wfes.review.pageData | 0.2 | candidate data | reviewPageData() |
 | review | window.wfes.review.decision | 0.2 | candidate data and review decision made | reviewDecision |
 | review | window.wfes.edit | 0.6 | information about types of edits | edit() |
-| review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) ||
-| profile | window.wfes.profile | 0.3 | user profile data ||
+| review | window.wfes.review.appeal | 0.9 | appeal data (id, statement) | reviewAppeal() |
+| profile | window.wfes.profile | 0.3 | user profile data | profile() |
 | nominations | window.wfes.nominations.list | 0.4 | list of nominations | nominationsList() |
 | nominations | window.wfes.nominations.detail | 0.4 | details of selected nomination | nominationDetail() |
-| --- | window.wfes.properties | 0.6 | properties ||
-| messages | window.wfes.messages | 0.7 | language strings ||
+| --- | window.wfes.properties | 0.6 | properties | properties() |
+| messages | window.wfes.messages | 0.7 | language strings | messages() |
 | nominations | window.wfes.nominations.canAppeal| 0.8 | appeal available? | canAppeal() |
 | nominations | window.wfes.nominations.wayspots | 0.8 | -empty- ||
