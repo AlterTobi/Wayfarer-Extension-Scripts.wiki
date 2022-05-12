@@ -36,6 +36,12 @@ returns details of selected nomination
 ### wfVersion()
 ### reviewPageData()
 ### edit()
+### reviewDecision()
+### reviewAppeal()
+### properties()
+### messages()
+### userId()
+returns a hash, based on user's email
 
 ## setter
 
