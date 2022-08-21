@@ -1,4 +1,10 @@
 # Informationen zu einigen Wayfarer Erweiterungs-Scripten
+## Wayfarer Tools
+**Status**: aktive Webseite mit den aktuell gepflegten Userscripts für Wayfarer
+
+https://wayfarer.tools/
+
+
 ## Wayfarer Plus (WF+)
 **Status**: Weiterentwicklung eingestellt, seit dem Wayfarer-Update von August 2021 nicht mehr funktionsfähig
 
