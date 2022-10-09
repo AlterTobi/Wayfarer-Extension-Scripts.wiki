@@ -32,6 +32,8 @@ all functions are prefixed by **window.wfes.g**
 returns the nominations list
 ### nominationDetail()
 returns details of selected nomination
+### baseVersion()
+returns wfes-Base's version
 ### canAppeal()
 ### wfVersion()
 ### reviewPageData()
@@ -67,7 +69,8 @@ create a notification message in lower right corner
 | --- | --- | --- |
 | msg | string | the message string  |
 | color | string, optional | background color, must be one of "red", "blue", "orange", "green", default is "green" |
-
+### hasMinVersion(minversion)
+returns true if version of wfes-Base is greater or equal minversion
 
 ## Data Structures - discontinued / how to get them now
 | Page/URL | Variable | since | Description | get with |
