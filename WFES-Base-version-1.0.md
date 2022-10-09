@@ -61,6 +61,13 @@ Save content as name in localStorage
 Save content as name in sessionStorage
 ### makeIDbasedDictionary(itemlist)
 return id based dict from itemlist
+### createNotification(msg[, color])
+create a notification message in lower right corner
+| param | type | description |
+| --- | --- | --- |
+| msg | string | the message string  |
+| color | string, optional | background color, must be one of "red", "blue", "orange", "green", default is "green" |
+
 
 ## Data Structures - discontinued / how to get them now
 | Page/URL | Variable | since | Description | get with |
