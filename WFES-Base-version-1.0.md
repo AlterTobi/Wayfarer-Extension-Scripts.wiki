@@ -55,7 +55,7 @@ Add CSS-Element to document's head section as long it does not yet exist.
 | param | description |
 | --- | --- |
 | id | id for HTML style tag |
-| style | text containing the CSS |
+| styles | text containing the CSS |
 
 ### localSave(name, content)
 Save content as name in localStorage
@@ -71,11 +71,12 @@ create a notification message in lower right corner
 | color | string, optional | background color, must be one of "red", "blue", "orange", "green", default is "green" |
 ### hasMinVersion(minversion)
 returns true if version of wfes-Base is greater or equal minversion
-### waitForElem(selector) - Promise (since v1.7.0)
+### waitForElem(selector, maxWaitTime = 5000) - Promise (since v1.7.0)
 wait until a DOM element appears
 | param | type | description |
 | --- | --- | --- |
-| selector| string | the query selector  |
+| selector| string | the query selector of the element |
+| maxWaitTime | integer, optional | max time to wait for element in ms, default = 5 seconds  |
 
 ## Data Structures - discontinued / how to get them now
 | Page/URL | Variable | since | Description | get with |
