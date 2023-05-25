@@ -43,6 +43,7 @@ returns wfes-Base's version
 ### reviewDecision()
 ### reviewAppeal()
 ### properties()
+### settings()
 ### messages()
 ### userId()
 returns a hash, based on user's email
