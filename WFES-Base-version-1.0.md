@@ -18,6 +18,7 @@
 | --- | WFESPropertiesLoaded | 0.6 | properties loaded |
 | --- | WFESVersionChanged | 1.0 | got wf Version from request |
 | all | WFESPageLoaded | 1.8 | page loaded |
+| settings | WFESSettingsLoaded | 1.8 | settings page loaded |
 
 ### usage example
     ...
