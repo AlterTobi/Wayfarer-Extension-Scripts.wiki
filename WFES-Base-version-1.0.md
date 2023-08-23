@@ -62,8 +62,14 @@ Add CSS-Element to document's head section as long it does not yet exist.
 
 ### localGet(name, content="") - Promise
 get saved data from localStorage, or content if nothing exists
+### localGetIDBcompat (name, content="") - Promise (since v1.9.0)
+get saved data from IndexedDB, or content if nothing exists, compatible to localStorage (name-value-pairs)
+
 ### localSave(name, content) - Promise
 Save content as name in localStorage
+### localSaveIDBcompat(name, content) - Promise (since v1.9.0)
+Save content as name in IndexedDB, compatible to localStorage (name-value-pairs)
+
 ### sessionGet(name, content="") - Promise
 get saved data from sessionStorage, or content if nothing exists
 ### sessionSave(name, content) - Promise
