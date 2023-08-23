@@ -60,13 +60,13 @@ Add CSS-Element to document's head section as long it does not yet exist.
 | id | id for HTML style tag |
 | styles | text containing the CSS |
 
-### localGet(name, content="")
+### localGet(name, content="") - Promise
 get saved data from localStorage, or content if nothing exists
-### localSave(name, content)
+### localSave(name, content) - Promise
 Save content as name in localStorage
-### sessionGet(name, content="")
+### sessionGet(name, content="") - Promise
 get saved data from sessionStorage, or content if nothing exists
-### sessionSave(name, content)
+### sessionSave(name, content) - Promise
 Save content as name in sessionStorage
 ### makeIDbasedDictionary(itemlist)
 return id based dict from itemlist
