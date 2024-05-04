@@ -15,6 +15,7 @@
 | profile | WFESProfileLoaded | 0.3 | user profile loaded |
 | nominations | WFESNominationListLoaded | 0.4 | nominations list loaded |
 | nominations | WFESNominationDetailLoaded | 0.4 | selected nomination loaded |
+| nominations | WFESNominationDetailLoadedXXX | 2.2 | XXX = nomination type (NOMINATION, PHOTO, EDIT_TITLE, ...) |
 | --- | WFESPropertiesLoaded | 0.6 | properties loaded |
 | --- | WFESVersionChanged | 1.0 | got wf Version from request |
 | all | WFESPageLoaded | 1.8 | page loaded |
