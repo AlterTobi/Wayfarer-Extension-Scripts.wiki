@@ -4,7 +4,7 @@
 | Page | Event | since | Description |
 |------|-------|-------|-------------|
 | home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded |
-| hone | WFESShowCaseClick | 1.1 | click arrow to switch between Wayspots on showcase |
+| home | WFESShowCaseClick | 1.1 | click arrow to switch between Wayspots on showcase |
 | review | WFESReviewPageLoaded | 0.2 | review candidate page loaded  (all)|
 | review | WFESReviewPageNewLoaded| 0.5 | review loaded - new candidate |
 | review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
