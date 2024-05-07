@@ -11,7 +11,7 @@ https://wayfarer.tools/
 **Type**: Browser-Erweiterung (Firefox, Chrome)
 
 ## Wayfarer Plus Ultra
-**Status**: Weiterentwicklung eingestellt
+**Status**: Weiterentwicklung eingestellt, nicht mehr funktionsfähig
 
 **Type**: Browser-Erweiterung (Firefox - Add-On store, Chrome z.Z. manuell zu installieren)
 
