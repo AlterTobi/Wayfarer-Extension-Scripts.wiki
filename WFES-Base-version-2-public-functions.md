@@ -31,12 +31,24 @@ Save content as name in sessionStorage
 ### makeIDbasedDictionary(itemlist)
 return id based dict from itemlist
 
-### createNotification(msg[, color])
+### createNotification(msg[, color], [callbackConfig])
 create a notification message in lower right corner
-| param | type | description |
-| --- | --- | --- |
-| msg | string | the message string  |
-| color | string, optional | background color, must be one of "red", "blue", "orange", "green", default is "green" |
+| param | type | Version | description |
+| --- | --- | --- | --- |
+| msg | string | 2.0 | the message string  |
+| color | string, optional | 2.0 | background color, must be one of "red", "blue", "orange", "fuchsia", "green", default is "green" |
+| callbackConfig | object, optional | 2.3 | optional callback funktion with parameters, see below |
+
+Since Base 2.3 it's possible to have an optional callback. Notification will display a button 
+
+    callbackConfig {
+      callback: Function  : required - the function to call
+      params: Array : optional - parameters for the callback function
+      actionIcon: String : optional - one of "play_circle", "search", "autorenew"
+    }
+
+(more icons added on request, must be from material font)
+
 
 ### hasMinVersion(minversion)
 returns true if version of wfes-Base is greater or equal minversion
