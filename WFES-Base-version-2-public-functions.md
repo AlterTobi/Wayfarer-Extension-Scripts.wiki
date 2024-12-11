@@ -44,7 +44,7 @@ Since Base 2.3 it's possible to have an optional callback. Notification will dis
     callbackConfig {
       callback: Function  : required - the function to call
       params: Array : optional - parameters for the callback function
-      actionIcon: String : optional - one of "play_circle", "search", "autorenew"
+      icon: String : optional - one of "play", "search", "renew", 
     }
 
 (more icons added on request, must be from material font)
