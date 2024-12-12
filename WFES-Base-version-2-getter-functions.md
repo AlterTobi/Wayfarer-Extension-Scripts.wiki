@@ -19,3 +19,5 @@ returns wfes-Base's version
 ### messages()
 ### userId()
 returns a hash, based on user's email
+### logStorageName() - Base v2.4.0
+returns IDB storage name for notification log messages
