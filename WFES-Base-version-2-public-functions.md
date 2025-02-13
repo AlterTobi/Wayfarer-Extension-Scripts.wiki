@@ -49,7 +49,7 @@ Since Base 2.3 it's possible to have an optional callback. Notification will dis
 
 (more icons added on request, must be from material font)
 
-Message can be either a single string or an array of strings. If an array is provided, each string will be displayed on a new line.
+Starting with version 2.4 message can be either a single string or an array of strings. If an array is provided, each string will be displayed on a new line.
 
 ### hasMinVersion(minversion)
 returns true if version of wfes-Base is greater or equal minversion
