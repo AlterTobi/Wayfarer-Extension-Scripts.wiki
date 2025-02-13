@@ -35,7 +35,7 @@ return id based dict from itemlist
 create a notification message in lower right corner
 | param | type | Version | description |
 | --- | --- | --- | --- |
-| msg | string | 2.0 | the message string  |
+| msg | string\|array | 2.4 | the message string or an array of strings (since 2.4) |
 | color | string, optional | 2.0 | background color, must be one of "red", "blue", "orange", "fuchsia", "green", default is "green" |
 | callbackConfig | object, optional | 2.3 | optional callback funktion with parameters, see below |
 
@@ -49,6 +49,7 @@ Since Base 2.3 it's possible to have an optional callback. Notification will dis
 
 (more icons added on request, must be from material font)
 
+Message can be either a single string or an array of strings. If an array is provided, each string will be displayed on a new line.
 
 ### hasMinVersion(minversion)
 returns true if version of wfes-Base is greater or equal minversion
