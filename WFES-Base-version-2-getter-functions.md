@@ -6,8 +6,8 @@ _all functions are prefixed by **window.wfes.g**_
 returns wfes-Base's version
 ### canAppeal()
 ### edit()
-### logStorageName() - since v2.3.0
-returns IDB storage name for notification log messages
+### ~~logStorageName() - since v2.3.0~~
+~~returns IDB storage name for notification log messages~~
 ### nominationDetail()
 returns details of selected nomination
 ### nominationsList()
