@@ -5,6 +5,8 @@ _all functions are prefixed by **window.wfes.g**_
 ### baseVersion()
 returns wfes-Base's version
 ### canAppeal()
+### curentPage() - since v2.5.0
+returns a constant for the current page, see wfPages()
 ### edit()
 ### ~~logStorageName() - since v2.3.0~~
 ~~returns IDB storage name for notification log messages~~
@@ -21,4 +23,7 @@ returns the nominations list
 ### showcase()
 ### userId()
 returns a hash, based on user's email
+### wfPages()
+returns object of constants for the various pages
+{ HOME, REVIEW, PROFILE, MANAGE, MANAGE_DETAIL, PROPERTIES, SETTINGS, HELP}
 ### wfVersion()
