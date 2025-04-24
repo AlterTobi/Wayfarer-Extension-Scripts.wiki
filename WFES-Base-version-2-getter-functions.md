@@ -10,6 +10,9 @@ returns a constant for the current page, see wfPages()
 ### edit()
 ### ~~logStorageName() - since v2.3.0~~
 ~~returns IDB storage name for notification log messages~~
+### isPage(...PAGES) - since v2.5.0
+param: one or more constants from wfPages()
+returns true, if current page one of ...pages, false otherwise
 ### nominationDetail()
 returns details of selected nomination
 ### nominationsList()
