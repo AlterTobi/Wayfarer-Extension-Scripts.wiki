@@ -45,6 +45,7 @@ Since Base 2.3 it's possible to have an optional callback. Notification will dis
       callback: Function  : required - the function to call
       params: Array : optional - parameters for the callback function
       icon: String : optional - one of "play", "search", "renew", 
+      autoclose: number : optional - number of seconds before notification closes automatically
     }
 
 (more icons added on request, must be from material font)
