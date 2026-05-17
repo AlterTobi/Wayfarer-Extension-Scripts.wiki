@@ -3,8 +3,8 @@
 ## Events
 | Page | Event | since | Description |
 |------|-------|-------|-------------|
-| home | WFESHomePageLoaded | 0.1 | Wayfarer Home page (showcase) is loaded |
-| home | WFESShowCaseClick | 1.1 | click arrow to switch between Wayspots on showcase |
+| ~home~ | ~WFESHomePageLoaded~ | ~0.1~ | ~Wayfarer Home page (showcase) is loaded~ |
+| ~home~ | ~WFESShowCaseClick~ | ~1.1~ | ~click arrow to switch between Wayspots on showcase~ |
 | review | WFESReviewPageLoaded | 0.2 | review candidate page loaded  (all)|
 | review | WFESReviewPageNewLoaded| 0.5 | review loaded - new candidate |
 | review | WFESReviewPageEditLoaded| 0.5 | review loaded - title/location/description edit|
@@ -38,3 +38,5 @@
 ## public functions
 [[WFES Base version 2 public functions]]
 
+## notice
+Home page (showcase) is replaced by Wayfarer map. Functionality is still implemented in WFES, but is never called by the Wayfarer web site.
