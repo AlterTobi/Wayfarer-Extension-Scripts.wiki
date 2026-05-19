@@ -21,6 +21,10 @@
 | all | WFESPageLoaded | 1.8 | page loaded |
 | settings | WFESSettingsLoaded | 1.8 | settings page loaded |
 | help | WFESHelpPageLoaded | 1.8 | help page loaded |
+| map | WFESMapLoaded | 2.7 | map page loaded |
+| map | WFESMapFullLoaded| 2.7 | map page loaded - all details |
+| map | WFESMapLowzoomLoaded | 2.7 | map page loaded - low zoom |
+
 
 ### usage example
     ...
