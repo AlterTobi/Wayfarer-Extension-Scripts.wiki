@@ -17,7 +17,7 @@ returns true, if current page one of ...pages, false otherwise
 returns details of selected nomination
 ### nominationsList()
 returns the nominations list
-### mapdata() - since v2.7.0
+### mapData() - since v2.7.1
 returns wayspot info from map
 
 datails are depending on zoom level
