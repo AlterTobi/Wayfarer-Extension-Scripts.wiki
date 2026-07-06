@@ -24,7 +24,9 @@
 | map | WFESMapLoaded | 2.7 | map page loaded |
 | map | WFESMapFullLoaded| 2.7 | map page loaded - all details |
 | map | WFESMapLowzoomLoaded | 2.7 | map page loaded - low zoom |
-
+| map | WFESMapLivePoisInRadius | 2.8 | click in map - pois in radius loaded |
+| map/poi | WFESMapPoiImagesLoaded | 2.8 | wayspot selected - images loaded |
+| map/poi | WFESMapPoiDetailsLoaded | 2.8 | wayspot selected - datails loaded |
 
 ### usage example
     ...
