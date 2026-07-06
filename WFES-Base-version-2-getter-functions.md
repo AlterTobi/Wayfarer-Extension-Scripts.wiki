@@ -13,14 +13,16 @@ returns a constant for the current page, see wfPages()
 ### isPage(...PAGES) - since v2.5.0
 param: one or more constants from wfPages()
 returns true, if current page one of ...pages, false otherwise
-### nominationDetail()
-returns details of selected nomination
-### nominationsList()
-returns the nominations list
+### livePois() - since v2.8
+returns live poi data from radius in map
 ### mapData() - since v2.7.1
 returns wayspot info from map
 
 datails are depending on zoom level
+### nominationDetail()
+returns details of selected nomination
+### nominationsList()
+returns the nominations list
 ### messages()
 ### properties()
 ### reviewAppeal()
