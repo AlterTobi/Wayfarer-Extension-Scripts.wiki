@@ -24,6 +24,10 @@ returns details of selected nomination
 ### nominationsList()
 returns the nominations list
 ### messages()
+### poiDetails() - since v2.8
+data for selected wayspot in mao
+### poiImages() - since v2.8
+image data for selected wayspot in mao
 ### properties()
 ### reviewAppeal()
 ### reviewDecision()
