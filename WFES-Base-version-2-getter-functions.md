@@ -34,6 +34,8 @@ image data for selected wayspot in mao
 ### reviewPageData()
 ### settings()
 ### showcase()
+### submitAvailable() - since v2.9
+number of open submits (new, edit, photo, ...)
 ### userId()
 returns a hash, based on user's email
 ### wfPages()
