@@ -27,7 +27,8 @@
 | map | WFESMapLivePoisInRadius | 2.8 | click in map - pois in radius loaded |
 | map/poi | WFESMapPoiImagesLoaded | 2.8 | wayspot selected - images loaded |
 | map/poi | WFESMapPoiDetailsLoaded | 2.8 | wayspot selected - datails loaded |
-| submit | WFESSubmitAvailable | 2.9 | submit pages opened - availeble data loaded |
+| submit | WFESSubmitAvailable | 2.9 | submit page opened - availeble data loaded |
+| startpage | WFESStartpageLoaded | 2.9 | startpage loaded (not logged in) |
 
 ### usage example
     ...
