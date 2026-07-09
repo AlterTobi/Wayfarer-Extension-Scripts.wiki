@@ -15,6 +15,8 @@ param: one or more constants from wfPages()
 returns true, if current page one of ...pages, false otherwise
 ### livePois() - since v2.8
 returns live poi data from radius in map
+### loginConfig() - since v2.9
+data available when not logged in
 ### mapData() - since v2.7.1
 returns wayspot info from map
 
