@@ -8,6 +8,7 @@ returns wfes-Base's version
 ### curentPage() - since v2.5.0
 returns a constant for the current page, see wfPages()
 ### edit()
+### drafts() - since v2.9
 ### ~~logStorageName() - since v2.3.0~~
 ~~returns IDB storage name for notification log messages~~
 ### isLoggedIn()
